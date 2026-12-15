@@ -22,7 +22,7 @@ if [ -z "$2" ]; then
 	OUTDIR=wndb_offsets/wndb_compat
 fi
 mkdir -p "${OUTDIR}"
-echo "DIR:   "${OUTDIR}"" 1>&2;
+echo "DIR:   ${OUTDIR}" 1>&2;
 
 jar=yaml2wndb-3.1.0-uber.jar
 if [ ! -e "${jar}" ]; then
@@ -30,7 +30,7 @@ if [ ! -e "${jar}" ]; then
     echo "Non existing uber jar" >&2
     exit 1
     fi
-  ln -s "target/${jar}"
+  ln -s "target/${jar}" .
   fi
 if [ ! -e "${jar}" ]; then
   echo "Non existing uber jar" >&2
