@@ -3,7 +3,7 @@
 # Copyright (c) 2024. Bernard Bou.
 #
 
-set -e
+set -Eeo pipefail
 
 # P A R A M S
 

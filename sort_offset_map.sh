@@ -1,6 +1,6 @@
 #!/bin/bash
 
-set -e
+set -Eeo pipefail
 
 if [ -z "$1" ]; then
   >&2 echo "No target dir"

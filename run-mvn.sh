@@ -1,6 +1,6 @@
 #!/bin/bash
 
-set -e
+set -Eeo pipefail
 
 #
 # Copyright (c) 2024. Bernard Bou.
